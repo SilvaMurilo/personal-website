@@ -1,0 +1,30 @@
+[
+  {
+    "company": "Omni Saúde",
+    "role": "Backend Engineer",
+    "period": "Nov 2025 – Presente",
+    "description": "Manutenção e evolução de APIs em sistema crítico de saúde. Integrações externas, otimização de queries, garantia de disponibilidade em produção.",
+    "metrics": ["Alta disponibilidade", "Integrações externas", "Otimização de queries"]
+  },
+  {
+    "company": "OwemPay",
+    "role": "Desenvolvedor Pleno",
+    "period": "Dez 2024 – Nov 2025",
+    "description": "Reestruturei a arquitetura de core banking para escalar 5x. Estruturei 3 gateways redundantes, integrei Matera, Celcoin, FitBank e Asaas. Participei de decisões estratégicas com a diretoria.",
+    "metrics": ["50 vendas/s", "100% Uptime", "Faturamento 10x"]
+  },
+  {
+    "company": "OwemPay",
+    "role": "Desenvolvedor Júnior",
+    "period": "Jul 2023 – Dez 2024",
+    "description": "Construí a base do core banking com controle de saldo em concorrência. Reconstruí o checkout de pagamentos com foco em velocidade e conversão.",
+    "metrics": ["10 → 50 vendas/s", "Checkout: 40s → 12s", "+500% Faturamento"]
+  },
+  {
+    "company": "Focus Desenvolvimento",
+    "role": "Estagiário",
+    "period": "Abr – Jul 2023",
+    "description": "Automatização de relatórios em sistema de saúde. Otimização de queries SQL Server com ganhos expressivos de tempo de resposta.",
+    "metrics": ["-15s por consulta SQL", "Relatórios automatizados"]
+  }
+]

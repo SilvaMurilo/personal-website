@@ -1,0 +1,22 @@
+[
+  {
+    "icon": "heroicons:bolt",
+    "title": "APIs Escaláveis",
+    "description": "Desenvolvimento de APIs REST de alta performance com Node.js, TypeScript e NestJS."
+  },
+  {
+    "icon": "heroicons:banknotes",
+    "title": "Integrações Financeiras",
+    "description": "Conexão com plataformas BaaS, gateways de pagamento e sistemas de core banking."
+  },
+  {
+    "icon": "heroicons:chart-bar",
+    "title": "Otimização de Performance",
+    "description": "Análise de queries, refatoração e melhoria de throughput em sistemas existentes."
+  },
+  {
+    "icon": "heroicons:light-bulb",
+    "title": "Consultoria Técnica",
+    "description": "Apoio em decisões de arquitetura, modelagem de sistemas e planejamento de escala."
+  }
+]

@@ -1,0 +1,62 @@
+{
+  "categories": [
+    {
+      "name": "Linguagens",
+      "icon": "heroicons:code-bracket",
+      "skills": [
+        { "name": "TypeScript", "level": "core" },
+        { "name": "JavaScript", "level": "core" },
+        { "name": "SQL", "level": "core" }
+      ]
+    },
+    {
+      "name": "Backend",
+      "icon": "heroicons:server",
+      "skills": [
+        { "name": "Node.js", "level": "core" },
+        { "name": "NestJS", "level": "core" },
+        { "name": "Express", "level": "core" },
+        { "name": "Bun", "level": "proficient" }
+      ]
+    },
+    {
+      "name": "Banco de Dados",
+      "icon": "heroicons:circle-stack",
+      "skills": [
+        { "name": "PostgreSQL", "level": "core" },
+        { "name": "Firestore", "level": "proficient" },
+        { "name": "Supabase", "level": "proficient" },
+        { "name": "Oracle", "level": "proficient" },
+        { "name": "SQL Server", "level": "proficient" }
+      ]
+    },
+    {
+      "name": "Infra & DevOps",
+      "icon": "heroicons:cube",
+      "skills": [
+        { "name": "Docker", "level": "core" },
+        { "name": "GCP", "level": "core" },
+        { "name": "Linux", "level": "core" },
+        { "name": "Git", "level": "proficient" }
+      ]
+    },
+    {
+      "name": "Frontend",
+      "icon": "heroicons:computer-desktop",
+      "skills": [
+        { "name": "Remix", "level": "proficient" },
+        { "name": "React", "level": "proficient" },
+        { "name": "Tailwind CSS", "level": "proficient" }
+      ]
+    },
+    {
+      "name": "Metodologias",
+      "icon": "heroicons:users",
+      "skills": [
+        { "name": "Scrum", "level": "core" },
+        { "name": "Kanban", "level": "core" },
+        { "name": "Testes Unitários", "level": "proficient" }
+      ]
+    }
+  ]
+}

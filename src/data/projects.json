@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Core Banking de Alta Performance",
+    "description": "Sistema financeiro que precisava escalar 5x para suportar o crescimento da operação. Reestruturei a arquitetura de processamento, implementei gateways redundantes e integrei múltiplas plataformas BaaS.",
+    "stack": ["TypeScript", "Bun", "PostgreSQL", "Oracle", "REST APIs"],
+    "metric": "50 vendas/s",
+    "metricLabel": "Throughput",
+    "secondMetric": "100% Uptime"
+  },
+  {
+    "title": "Checkout que Converte",
+    "description": "Checkout de pagamentos com alta taxa de abandono. Reconstruí a experiência com foco em velocidade e recuperação de carrinhos, reduzindo drasticamente o tempo de conclusão.",
+    "stack": ["Remix", "React", "Tailwind CSS"],
+    "metric": "40s → 12s",
+    "metricLabel": "Tempo de checkout",
+    "secondMetric": "+Conversões"
+  },
+  {
+    "title": "APIs para Saúde Digital",
+    "description": "Sistema crítico de saúde que exige estabilidade absoluta. Atuo na manutenção evolutiva, integrações externas e otimização contínua de performance.",
+    "stack": ["Node.js", "NestJS", "PostgreSQL"],
+    "metric": "Alta disponibilidade",
+    "metricLabel": "SLA",
+    "secondMetric": "Integrações externas"
+  }
+]
