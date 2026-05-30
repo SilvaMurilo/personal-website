@@ -37,4 +37,35 @@
     });
   });
 
+  if (!reducedMotion) {
+    const revealEls = document.querySelectorAll('.reveal');
+
+    const revealObserver = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('revealed');
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.1, rootMargin: '0px 0px -40px 0px' }
+    );
+
+    revealEls.forEach(function (el) {
+      const siblings = Array.from(
+        el.parentElement.querySelectorAll(':scope > .reveal')
+      );
+      const idx = siblings.indexOf(el);
+      if (idx > 0) {
+        el.style.transitionDelay = idx * 80 + 'ms';
+      }
+      revealObserver.observe(el);
+    });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function (el) {
+      el.classList.add('revealed');
+    });
+  }
+
 })();
